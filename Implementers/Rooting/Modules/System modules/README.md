@@ -4,7 +4,11 @@ The installation package for a system module is usually a ``.zip`` file.
 
 Since the module repository page in different root managers already provides a wide variety of system modules, this directory will only store some system modules frequently used for bypassing. 
 
-- AlwaysStrong: [https://github.com/evoker0/AlwaysStrong](https://github.com/evoker0/AlwaysStrong)
+The stored system modules are listed below in ascending order of their English names. 
+
+- AlwaysStrong
+  - [https://github.com/evoker0/AlwaysStrong](https://github.com/evoker0/AlwaysStrong)
+  - [https://gitlab.com/Evokerr/AlwaysStrong/-/releases](https://gitlab.com/Evokerr/AlwaysStrong/-/releases)
 - Audit Patch: [https://github.com/aviraxp/ZN-AuditPatch](https://github.com/aviraxp/ZN-AuditPatch)
 - BRENE: [https://github.com/rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE)
 - HMA-OSS: [https://github.com/frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS)
@@ -30,7 +34,11 @@ Since the module repository page in different root managers already provides a w
 
 由于不同 root 管理器的官方模块仓库页已经很系统地提供了各种各样的系统模块，本目录下仅存储一些过检常用的系统模块。
 
-- AlwaysStrong：[https://github.com/evoker0/AlwaysStrong](https://github.com/evoker0/AlwaysStrong)
+被存储的系统模块按其英文名升序列举如下。
+
+- AlwaysStrong
+  - [https://github.com/evoker0/AlwaysStrong](https://github.com/evoker0/AlwaysStrong)
+  - [https://gitlab.com/Evokerr/AlwaysStrong/-/releases](https://gitlab.com/Evokerr/AlwaysStrong/-/releases)
 - Audit Patch：[https://github.com/aviraxp/ZN-AuditPatch](https://github.com/aviraxp/ZN-AuditPatch)
 - BRENE：[https://github.com/rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE)
 - HMA-OSS：[https://github.com/frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS)

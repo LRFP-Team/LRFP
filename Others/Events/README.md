@@ -17,6 +17,7 @@ Events related to LRFP are stored here.
 - 20250624: HMA supported the interception of the application list detection by launching activities below Android 13. 
 - 20250917(-20260226): There is a large-scale account logging-out and blocking phenomenon in WeChat. Most blocked accounts are ``8.0.56`` or above, especially ``8.0.62``. 
 - 20251220: Some PIF variants were reported as malicious. 
+- 20251221: The Bank of China (Hong Kong) Android application has adopted a more aggressive environmental detection strategy, introducing detection mechanisms that are more difficult to circumvent and raising detection strictness to an unprecedented level. 
 - 20260202: Telegram channels containing a large number of ``*.apk`` files were maliciously reported. 
 - 20260325: Some plugins that are explicitly prohibited from distribution in certain regions are being widely disseminated on popular social media platforms in those regions. 
 - 20260331: The LSPosed official released official LSPosed based on libxposed101. 
@@ -31,7 +32,10 @@ Events related to LRFP are stored here.
 - 20260704: QStory announced it would be discontinued due to drama. 
 - 20260706: Some plugin developers have received lawyers' letters. 
 - 20260914-present: Some developers' GitHub accounts have been suspended for unknown reasons. Some of their GitHub organizations have been suspended as well. 
+- 20261028: Daniel decides to discontinue all flashers on his website. 
 - 20261031: BakaSU and some other KSU variants fixed the Linux Security Module (LSM) object layout offset bug that could cause kernel panics in its kernel-level root solution. Please refer to [lsm-offset-bridge](./lsm-offset-bridge) for details. 
+- 20261025-20261103: The Bank of China (Hong Kong) and Octopus Android applications have adopted more aggressive strategies, introducing detection mechanisms that are harder to bypass and reaching an all-time high in detection intensity. Users on lower Android versions appear to be unaffected. 
+- 20261127: When disaster strikes, help comes from all sides. 
 
 ---
 
@@ -54,6 +58,7 @@ Events related to LRFP are stored here.
 - 20250624：HMA 支持拦截 Android 13 以下通过启动活动来实现应用程序列表检测的检测。
 - 20250917（至 20260226）：微信出现大规模下线用户和封号现象，集中于 ``8.0.56`` 及以上版本，在 ``8.0.62`` 版本尤为突出。
 - 20251220：一些 PIF 变体被曝恶意。
+- 20251221：中国银行（香港）安卓应用在环境检测方面采取了更为激进的策略，引入了更难以绕过的检测机制，检测强度达到历史最高水平。
 - 20260202：含有大量 ``*.apk`` 文件的 Telegram 频道被恶意举报。
 - 20260325：一些已明确禁止在某些地区传播的插件在该地区的知名社交平台上被大范围传播。
 - 20260331：LSPosed 官方发布了基于 libxposed101 的 LSPosed 构建。
@@ -68,4 +73,7 @@ Events related to LRFP are stored here.
 - 20260704：QStory 因抓马事件宣布停更。
 - 20260706：一些插件的开发者被发律师函。
 - 20260914：部分开发者的 GitHub 账号被挂起，原因不明。他们的一些 GitHub 组织随之也被挂起。
+- 20261028：Daniel 决定停止在其网站上提供所有 Flashers。
 - 20261031：BakaSU 和其它一些 KSU 变体修复了其内核级 root 解决方案中可能因 Linux 安全模块（LSM）对象布局偏移量错误而导致内核崩溃的问题，详情可参阅 [lsm-offset-bridge](./lsm-offset-bridge)。
+- 20261025-20261103：中银香港（香港）和八达通安卓应用采取了更为激进的策略，引入了更难以绕过的检测机制，检测强度达到历史最高水平。使用较低版本安卓系统的用户似乎未受到影响。
+- 20261127：“一方有难，八方支援。”

@@ -6,7 +6,10 @@ implementations (e.g., QQ Repeater) based on framework layers as plugins, and sc
 Since each framework layer manager has a download tab and the plugin repository is already quite mature, only some plugins for bypassing or archived plugins are stored here. 
 Please download and install them from the plugin repository or Telegram channel if necessary. 
 
+The stored plugins are listed below in ascending order of their English names. 
+
 - Core Patch: [https://modules.lsposed.org/module/com.coderstory.toolkit/](https://modules.lsposed.org/module/com.coderstory.toolkit/)
+- DuckUSB: [https://github.com/Bouteillepleine/DuckUSB](https://github.com/Bouteillepleine/DuckUSB)
 - FuseFixer: [https://github.com/5ec1cff/FuseFixer](https://github.com/5ec1cff/FuseFixer)
 - HMA (closed-source): [https://t.me/HideMyApplist](https://t.me/HideMyApplist)
 - HMAL: [https://github.com/pumPCin/HMAL](https://github.com/pumPCin/HMAL)
@@ -22,7 +25,10 @@ Please download and install them from the plugin repository or Telegram channel 
 由于各框架层管理器均有下载选项卡且插件仓库已十分成熟，此处仅存储一些用于过检或已停更的插件。
 如有需要，请从插件仓库或电报频道下载安装。
 
+被存储的插件按其英文名升序列举如下。
+
 - 核心破解：[https://modules.lsposed.org/module/com.coderstory.toolkit/](https://modules.lsposed.org/module/com.coderstory.toolkit/)
+- DuckUSB：[https://github.com/Bouteillepleine/DuckUSB](https://github.com/Bouteillepleine/DuckUSB)
 - FuseFixer：[https://github.com/5ec1cff/FuseFixer](https://github.com/5ec1cff/FuseFixer)
 - HMA（闭源）：[https://t.me/HideMyApplist](https://t.me/HideMyApplist)
 - HMAL：[https://github.com/pumPCin/HMAL](https://github.com/pumPCin/HMAL)

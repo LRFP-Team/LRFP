@@ -117,8 +117,8 @@ Momo $\rightarrow$ Native Root Detector $\rightarrow$ Native Test ++ $\rightarro
 - **Official Links**: [https://github.com/eltavine/Duck-Detector-Refactoring](https://github.com/eltavine/Duck-Detector-Refactoring); [https://t.me/duck_detector](https://t.me/duck_detector)
 - **Source Status**: Yes
 - **Category**: Environment Detection
-- **Latest Version**: ``v2026.11.13-ec98379ce9c3 (1110)``
-- **Release Date**:  November 13th, 2026
+- **Latest Version**: ``v2026.12.03-256f5911b9a8 (1156)``
+- **Release Date**:  December 3rd, 2026
 - **Detection Remark**: This should be the most challenging one among all the detectors. Please report logs to the developers if the application crashes after launching. 
 
 ### Hunter
@@ -436,8 +436,8 @@ Momo $\rightarrow$ Native Root Detector $\rightarrow$ 牛头人 $\rightarrow$ Hu
 - **官方链接**：[https://github.com/eltavine/Duck-Detector-Refactoring](https://github.com/eltavine/Duck-Detector-Refactoring)；[https://t.me/duck_detector](https://t.me/duck_detector)
 - **开源状态**：是
 - **类别**：环境检测
-- **最新版本**：``v2026.11.13-ec98379ce9c3 (1110)``
-- **发行日期**： 2026 年 11 月 13 日
+- **最新版本**：``v2026.12.03-256f5911b9a8 (1156)``
+- **发行日期**： 2026 年 12 月 3 日
 - **检测备注**：This should be the most challenging one among all the detectors. Please report logs to the developers if the application crashes after launching. 这应该是目前最难以绕过的检测工具。如遇应用崩溃，请将日志报告给开发者。
 
 ### Hunter

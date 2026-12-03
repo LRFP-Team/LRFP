@@ -20,7 +20,7 @@ Events related to LRFP are stored here.
 - 20251221: The Bank of China (Hong Kong) Android application has adopted a more aggressive environmental detection strategy, introducing detection mechanisms that are more difficult to circumvent and raising detection strictness to an unprecedented level. 
 - 20260202: Telegram channels containing a large number of ``*.apk`` files were maliciously reported. 
 - 20260325: Some plugins that are explicitly prohibited from distribution in certain regions are being widely disseminated on popular social media platforms in those regions. 
-- 20260331: The LSPosed official released official LSPosed based on libxposed101. 
+- 20260331: The LSPosed official publicly released an official LSPosed based on ``libxposed101``. 
 - 20260404: Tools similar to MT Manager had their Dex string decryption functionality exposed as having vulnerabilities, and MT Manager subsequently fixed the issue. 
 - 20260407-20260609: Some LRFP-related repositories have updated slowly, not been updated for a long time, or have announced discontinuity. It is reported that some of these repositories were developed and maintained by senior middle school students in mainland China who are preparing for the college entrance examination. 
 - 20260502: Access to GitHub from mainland China is extremely unstable, exacerbated by DNS pollution. 
@@ -33,8 +33,8 @@ Events related to LRFP are stored here.
 - 20260706: Some plugin developers have received lawyers' letters. 
 - 20260914-present: Some developers' GitHub accounts have been suspended for unknown reasons. Some of their GitHub organizations have been suspended as well. 
 - 20261028: Daniel decides to discontinue all flashers on his website. 
-- 20261031: BakaSU and some other KSU variants fixed the Linux Security Module (LSM) object layout offset bug that could cause kernel panics in its kernel-level root solution. Please refer to [lsm-offset-bridge](./lsm-offset-bridge) for details. 
-- 20261025-20261103: The Bank of China (Hong Kong) and Octopus Android applications have adopted more aggressive strategies, introducing detection mechanisms that are harder to bypass and reaching an all-time high in detection intensity. Users on lower Android versions appear to be unaffected. 
+- 20261031: BakaSU and some other KSU variants fixed the Linux Security Module (LSM) object layout offset bug that could cause kernel panics in their kernel-level root solution. Please refer to [lsm-offset-bridge](./lsm-offset-bridge) for details. 
+- 20261025-20261103: The Bank of China (Hong Kong) and Octopus Android applications have enhanced the detection mechanisms. Users on lower Android versions appear to be unaffected. 
 - 20261127: When disaster strikes, help comes from all sides. 
 
 ---
@@ -61,7 +61,7 @@ Events related to LRFP are stored here.
 - 20251221：中国银行（香港）安卓应用在环境检测方面采取了更为激进的策略，引入了更难以绕过的检测机制，检测强度达到历史最高水平。
 - 20260202：含有大量 ``*.apk`` 文件的 Telegram 频道被恶意举报。
 - 20260325：一些已明确禁止在某些地区传播的插件在该地区的知名社交平台上被大范围传播。
-- 20260331：LSPosed 官方发布了基于 libxposed101 的 LSPosed 构建。
+- 20260331：LSPosed 官方公开发布了一个基于 ``libxposed101`` 的 LSPosed 构建。
 - 20260404：类似于 MT 管理器的工具的 Dex 字符串解密功能被曝存在风险，随后 MT 管理器修复了相关问题。
 - 20260407-20260609：与 LRFP 有关的部分存储库更新缓慢、长期未更新或宣布停更。据悉，其中一部分存储库由中国大陆的高中生开发和维护，他们正在准备高考。
 - 20260502：中国大陆访问 GitHub 网络十分不稳定，DNS 污染加剧。
@@ -75,5 +75,5 @@ Events related to LRFP are stored here.
 - 20260914：部分开发者的 GitHub 账号被挂起，原因不明。他们的一些 GitHub 组织随之也被挂起。
 - 20261028：Daniel 决定停止在其网站上提供所有 Flashers。
 - 20261031：BakaSU 和其它一些 KSU 变体修复了其内核级 root 解决方案中可能因 Linux 安全模块（LSM）对象布局偏移量错误而导致内核崩溃的问题，详情可参阅 [lsm-offset-bridge](./lsm-offset-bridge)。
-- 20261025-20261103：中银香港（香港）和八达通安卓应用采取了更为激进的策略，引入了更难以绕过的检测机制，检测强度达到历史最高水平。使用较低版本安卓系统的用户似乎未受到影响。
+- 20261025-20261103：中银香港（香港）和八达通安卓应用增强了检测机制，使用较低版本安卓系统的用户似乎未受到影响。
 - 20261127：“一方有难，八方支援。”

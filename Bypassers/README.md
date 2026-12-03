@@ -1,6 +1,6 @@
 ## Bypassers
 
-Currently, BakaSU (LKM/SUSFS) + Zygisk Next (v1.3.0 and later) is the optimal root and Zygisk bypassing combination, followed by Apatch + NoHello (kpm) + Zygisk Next (v1.3.0 and later), Magisk Alpha + Zygisk Next (v1.3.0 and later), and Magisk Delta + built-in Zygisk. 
+Currently, BakaSU (LKM + SUSFS) + Zygisk Next (v1.3.0 and later) is the optimal root and Zygisk bypassing combination, followed by Apatch + NoHello (kpm) + Zygisk Next (v1.3.0 and later), Magisk Alpha + Zygisk Next (v1.3.0 and later), and Magisk Delta + built-in Zygisk. 
 
 Given the following definitions, the development of bypassing can be briefly described. 
 
@@ -17,12 +17,12 @@ Given the following definitions, the development of bypassing can be briefly des
 - Magisk Fork + Zygisk Fork + Shamiko + LSPosed Fork + PIF + TS + HMA (2024)
 - Magisk Fork + Zygisk Fork + SUSFS/Shamiko/Zygisk Assistant + LSPosed Fork + PIF + TS + HMAL (the first season in 2025)
 - Magisk Fork + Zygisk Fork + SUSFS/Shamiko/NoHello + LSPosed Fork + PIF + TS + VBMeta Fixer + HMAL + Cleanup (the second season in 2025)
-- SukiSU-Ultra (LKM/SUSFS) + Zygisk Next (v1.2.9.1 and before) + Shamiko + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + Cleanup (the third season in 2025)
-- SukiSU-Ultra (LKM/SUSFS) + Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + Cleanup (the fourth season in 2025)
-- SukiSU-Ultra (LKM/SUSFS) + Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS/TEESimulator + VBMeta Fixer + Audit Patch + HMA + FuseFixer + Cleanup (the first season in 2026)
-- ReSukiSU (LKM/SUSFS) + Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator-RS/TEESimulator/TS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + Cleanup (the second season in 2026)
-- ReSukiSU (LKM/SUSFS) + Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator/TEESimulator-RS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + Cleanup (the third season in 2026)
-- BakaSU/KernelSU Next (LKM/SUSFS) + Zygisk Next (v1.3.0 and later) + LSPosed + OhMyKeymint + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + DuckUSB + Cleanup (the fourth season in 2026)
+- SukiSU-Ultra (LKM/(GKI + SUSFS)) + Zygisk Next (v1.2.9.1 and before) + Shamiko + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + Cleanup (the third season in 2025)
+- SukiSU-Ultra (LKM/(GKI + SUSFS)) + Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + Cleanup (the fourth season in 2025)
+- SukiSU-Ultra (LKM/(GKI + SUSFS)) + Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS/TEESimulator + VBMeta Fixer + Audit Patch + HMA + FuseFixer + Cleanup (the first season in 2026)
+- ReSukiSU (LKM/(GKI + SUSFS)) + Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator-RS/TEESimulator/TS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + Cleanup (the second season in 2026)
+- ReSukiSU (LKM/(GKI + SUSFS)) + Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator/TEESimulator-RS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + Cleanup (the third season in 2026)
+- BakaSU/KernelSU Next (LKM + SUSFS) + Zygisk Next (v1.3.0 and later) + LSPosed + OhMyKeymint + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + DuckUSB + Cleanup (the fourth season in 2026)
 
 Currently, even with the state-of-the-art bypassing techniques, the following effects still cannot be implemented appropriately. 
 
@@ -304,7 +304,7 @@ For special cases, please refer to [./specialCases.md](./specialCases.md).
 
 ## 过检方法
 
-目前，BakaSU（LKM/SUSFS）+ Zygisk Next（v1.3.0 及更高版本）是最好的 root + Zygisk 隐藏组合，其次为 Apatch + NoHello（KPM）+ Zygisk Next（v1.3.0 及更高版本）、Magisk Alpha + Zygisk Next（v1.3.0 及更高版本）和 Magisk Delta + 内置 Zygisk。
+目前，BakaSU（LKM + SUSFS）+ Zygisk Next（v1.3.0 及更高版本）是最好的 root + Zygisk 隐藏组合，其次为 Apatch + NoHello（KPM）+ Zygisk Next（v1.3.0 及更高版本）、Magisk Alpha + Zygisk Next（v1.3.0 及更高版本）和 Magisk Delta + 内置 Zygisk。
 
 通过将 Magisk Fork 定义为包括 Magisk、KSU、Apatch 及其变体在内的 root 方案，将 Zygisk Fork 定义为内置 Zygisk 和其它 Zygisk 实现，将 LSPosed Fork 定义为 LSPosed 及其变体，过检的发展历程可以简要描述如下。
 
@@ -317,12 +317,12 @@ For special cases, please refer to [./specialCases.md](./specialCases.md).
 - Magisk Fork + Zygisk Fork + Shamiko + LSPosed Fork + PIF + TS + HMA（2024 年）
 - Magisk Fork + Zygisk Fork + SUSFS/Shamiko/Zygisk Assistant + LSPosed Fork + PIF + TS + HMAL（2025 年第一季度）
 - Magisk Fork + Zygisk Fork + SUSFS/Shamiko/NoHello + LSPosed Fork + PIF + TS + VBMeta Fixer + HMAL + 残留清理（2025 年第二季度）
-- SukiSU-Ultra（LKM/SUSFS）+ Zygisk Next (v1.2.9.1 and before) + Shamiko + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + 残留清理（2025 年第三季度）
-- SukiSU-Ultra（LKM/SUSFS）+ Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + 残留清理（2025 年第四季度）
-- SukiSU-Ultra（LKM/SUSFS）+ Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS/TEESimulator + VBMeta Fixer + Audit Patch + HMA + FuseFixer + 残留清理（2026 年第一季度）
-- ReSukiSU（LKM/SUSFS）+ Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator-RS/TEESimulator/TS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + 残留清理（2026 年第二季度）
-- ReSukiSU（LKM/SUSFS）+ Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator/TEESimulator-RS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + 残留清理（2026 年第三季度）
-- BakaSU/KernelSU Next（LKM/SUSFS）+ Zygisk Next (v1.3.0 and later) + LSPosed + OhMyKeymint + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + DuckUSB + 残留清理（2026 年第四季度）
+- SukiSU-Ultra（LKM/(GKI + SUSFS)）+ Zygisk Next (v1.2.9.1 and before) + Shamiko + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + 残留清理（2025 年第三季度）
+- SukiSU-Ultra（LKM/(GKI + SUSFS)）+ Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS + VBMeta Fixer + Audit Patch + HMA + 残留清理（2025 年第四季度）
+- SukiSU-Ultra（LKM/(GKI + SUSFS)）+ Zygisk Next (v1.3.0 and later) + LSPosed Fork + PIF + TS/TEESimulator + VBMeta Fixer + Audit Patch + HMA + FuseFixer + 残留清理（2026 年第一季度）
+- ReSukiSU（LKM/(GKI + SUSFS)）+ Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator-RS/TEESimulator/TS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + 残留清理（2026 年第二季度）
+- ReSukiSU（LKM/(GKI + SUSFS)）+ Zygisk Next (v1.3.0 and later) + LSPosed + PIF + TEESimulator/TEESimulator-RS + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + 残留清理（2026 年第三季度）
+- BakaSU/KernelSU Next（LKM + SUSFS）+ Zygisk Next (v1.3.0 and later) + LSPosed + OhMyKeymint + HMA-OSS + VBMeta Fixer + Audit Patch + FuseFixer + DuckUSB + 残留清理（2026 年第四季度）
 
 目前，即使使用了最先进的过检技术，以下效果依旧无法使用合适的方案实现。
 
